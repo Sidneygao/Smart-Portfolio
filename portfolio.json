@@ -145,12 +145,5 @@
     "avg_cost": 145.0,
     "currency": "USD",
     "fx": 1
-  },
-  {
-    "symbol": "SOXL",
-    "shares": 200.0,
-    "avg_cost": 27.64,
-    "currency": "USD",
-    "fx": 1
   }
 ]
